@@ -1,3 +1,43 @@
+# Hello Tasker | Team Collaboration Platform
+
+> Project specification and development roadmap. Implementation and deployment have not been verified.
+
+## Overview
+
+Hello Tasker is designed to help teams organize projects, assign tasks and track progress through role-based workflows.
+
+## Proposed technology stack
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | Next.js, TypeScript, Tailwind CSS, shadcn/ui |
+| Forms and data | React Hook Form, Zod, TanStack Query |
+| Backend | Next.js API routes or Express (decision pending) |
+| Database | MongoDB, Mongoose |
+| Authentication | Clerk or secure cookie-based JWT (decision pending) |
+
+## Planned capabilities
+
+- Role-based access for administrators and members
+- Project deadlines, priorities and task assignments
+- Task comments, attachments and activity history
+- Dashboard analytics, notifications, search and filters
+- Profile and user administration
+
+## Development milestones
+
+- [ ] Initialize application and choose backend/authentication architecture
+- [ ] Implement authentication and authorization
+- [ ] Build project and task management
+- [ ] Add collaboration and reporting
+- [ ] Add automated tests and deploy
+
+## Security and deployment considerations
+
+Validate inputs, enforce server-side authorization, keep credentials in environment variables, and implement rate limiting and logging. Proposed hosting: Vercel, MongoDB Atlas and a separate backend host if required.
+
+## Original project specification
+
 TEAM TASK MANAGER APPLICATION
 
 Project Overview
