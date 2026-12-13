@@ -1,10 +1,16 @@
 # Hello Tasker | Team Collaboration Platform
 
-> Project specification and development roadmap. Implementation and deployment have not been verified.
+> Project specification and development roadmap, with an initial testable in-memory task domain module. The full-stack application and deployment are not implemented.
 
 ## Overview
 
 Hello Tasker is designed to help teams organize projects, assign tasks and track progress through role-based workflows.
+
+## Implemented domain prototype
+
+[`src/task-store.cjs`](src/task-store.cjs) implements task creation, assignment, role-scoped listing, status updates and input validation. It uses in-memory storage and expects already-authenticated, trusted actor objects; it is **not** an authentication system, API, database, or production service.
+
+Run `node --test tests/*.test.cjs` with Node.js 22 to exercise the domain behavior and authorization rules. GitHub Actions runs the same checks. No external dependencies are required.
 
 ## Proposed technology stack
 
